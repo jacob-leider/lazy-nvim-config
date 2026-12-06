@@ -1,9 +1,10 @@
 return {
   "saghen/blink.cmp",
   version = "*",
-  opts = function(_, opts)
-    opts.keymap = {
+  opts = {
+    keymap = {
+      -- hope this works
       preset = "super-tab",
-    }
-  end,
+    },
+  },
 }
