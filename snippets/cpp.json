@@ -1,0 +1,26 @@
+{
+  "Doxygen Comment Block": {
+    "prefix": [
+      "doc",
+      "dox"
+    ],
+    "body": [
+      "/**",
+      " * @brief ${1:Brief description}",
+      " * ",
+      " * @param ${2:param} ${3:Description}",
+      " * @return ${4:Return value}",
+      " */"
+    ],
+    "description": "Insert a Doxygen documentation block"
+  },
+  "Doxygen Brief Comment": {
+    "prefix": "docb",
+    "body": [
+      "/**",
+      " * @brief ${1:Description}",
+      " */"
+    ],
+    "description": "Insert a short Doxygen brief block"
+  }
+}
